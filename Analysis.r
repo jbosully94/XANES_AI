@@ -1,11 +1,3 @@
-################################################################################
-# XANES Spectroscopy Machine Learning Analysis
-# Author: James O'Sullivan
-# Description: Multi-method clustering and classification of X-ray Absorption
-#              Near Edge Structure (XANES) spectra using PCA, K-means, 
-#              hierarchical clustering, Random Forest, and PLS-DA
-################################################################################
-
 # Load required libraries ----
 library(tidyverse)
 library(ggplot2)
